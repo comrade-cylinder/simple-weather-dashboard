@@ -1,0 +1,7 @@
+# Ignore local secrets and common build artifacts
+config.js
+.env
+node_modules/
+dist/
+coverage/
+.DS_Store
